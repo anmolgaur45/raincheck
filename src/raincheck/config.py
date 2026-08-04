@@ -1,12 +1,14 @@
 CATALOG = "workspace"
 SCHEMA = "raincheck"
 
-# TODO both must match what the lakebase cdf sync is pointed at in the ui.
-CDF_CATALOG = "workspace"
+# Lakebase CDF refuses a destination catalog on Databricks default storage, which
+# is all Free Edition creates. raincheck_ops is backed by an S3 bucket instead.
+CDF_CATALOG = "raincheck_ops"
 CDF_SCHEMA = "raincheck_cdf"
 
 CHAT_ENDPOINT = "databricks-gpt-oss-120b"
 EMBED_ENDPOINT = "databricks-gte-large-en"
+VECTOR_SEARCH_ENDPOINT = "raincheck-vs"
 
 LAKEBASE_INSTANCE = "raincheck-lb"
 LAKEBASE_DB = "databricks_postgres"
