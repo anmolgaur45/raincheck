@@ -8,9 +8,9 @@ CDF_SCHEMA = "raincheck_cdf"
 CHAT_ENDPOINT = "databricks-gpt-oss-120b"
 EMBED_ENDPOINT = "databricks-gte-large-en"
 
-# TODO fill in once the lakebase project exists.
-LAKEBASE_INSTANCE = ""
+LAKEBASE_INSTANCE = "raincheck-lb"
 LAKEBASE_DB = "databricks_postgres"
+LAKEBASE_SCHEMA = "raincheck"
 
 BRONZE_API_RESPONSES = f"{CATALOG}.{SCHEMA}.bronze_api_responses"
 SILVER_FORECAST_HOURLY = f"{CATALOG}.{SCHEMA}.silver_forecast_hourly"
