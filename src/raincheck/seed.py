@@ -1,6 +1,7 @@
 import psycopg
+from pyspark.sql import SparkSession
 
-from raincheck import lakebase
+from raincheck import config, lakebase
 from raincheck.activity_seed import ACTIVITIES
 from raincheck.destinations import DESTINATIONS
 
@@ -42,6 +43,98 @@ DEMO_TRIPS = [
         ],
     },
 ]
+
+
+CONDITION_SCORE_COLUMNS = [
+    "destination_slug", "scheduled_date", "day_part", "activity_name", "source", "aqi_known",
+    "max_precipitation_probability", "sum_precipitation", "mean_apparent_temperature",
+    "max_us_aqi", "mean_uv_index", "max_wind_speed",
+    "penalty_rain", "penalty_heat", "penalty_cold", "penalty_aqi",
+    "penalty_uv", "penalty_wind", "penalty_timing",
+    "score", "dominant_penalty", "dominant_penalty_value", "dominant_metric", "dominant_metric_label",
+]
+
+CLIMATE_NORMAL_COLUMNS = [
+    "destination_slug", "month", "day_part",
+    "mean_apparent_temperature", "p90_apparent_temperature", "wet_hour_fraction",
+    "mean_precipitation", "mean_wind_speed", "hours_observed",
+]
+
+CONDITION_SCORES_DDL = """
+create table raincheck.gold_condition_scores (
+    destination_slug text not null,
+    scheduled_date date not null,
+    day_part text not null,
+    activity_name text not null,
+    source text not null,
+    aqi_known boolean not null,
+    max_precipitation_probability double precision,
+    sum_precipitation double precision,
+    mean_apparent_temperature double precision,
+    max_us_aqi double precision,
+    mean_uv_index double precision,
+    max_wind_speed double precision,
+    penalty_rain double precision,
+    penalty_heat double precision,
+    penalty_cold double precision,
+    penalty_aqi double precision,
+    penalty_uv double precision,
+    penalty_wind double precision,
+    penalty_timing double precision,
+    score double precision not null,
+    dominant_penalty text,
+    dominant_penalty_value double precision,
+    dominant_metric double precision,
+    dominant_metric_label text,
+    primary key (destination_slug, scheduled_date, day_part, activity_name)
+)
+"""
+
+CLIMATE_NORMALS_DDL = """
+create table raincheck.gold_climate_normals (
+    destination_slug text not null,
+    month integer not null,
+    day_part text not null,
+    mean_apparent_temperature double precision,
+    p90_apparent_temperature double precision,
+    wet_hour_fraction double precision,
+    mean_precipitation double precision,
+    mean_wind_speed double precision,
+    hours_observed bigint,
+    primary key (destination_slug, month, day_part)
+)
+"""
+
+
+def push_gold_tables(spark: SparkSession, conn: psycopg.Connection) -> dict[str, int]:
+    """Copy the gold tables into Postgres so the agent and app read one store.
+
+    plan.md has these arrive as managed synced tables. This workspace rejects
+    every synced table creation with an empty-catalog error from the Lakebase
+    API, so they are pushed directly instead. They are still rebuilt wholesale
+    and still read-only to the app, and schema.sql still does not declare them.
+    """
+    counts = {}
+    targets = [
+        ("raincheck.gold_condition_scores", CONDITION_SCORES_DDL,
+         CONDITION_SCORE_COLUMNS, config.GOLD_CONDITION_SCORES),
+        ("raincheck.gold_climate_normals", CLIMATE_NORMALS_DDL,
+         CLIMATE_NORMAL_COLUMNS, config.GOLD_CLIMATE_NORMALS),
+    ]
+    for table, ddl, columns, source in targets:
+        lakebase.execute(conn, f"drop table if exists {table}")
+        lakebase.execute(conn, ddl)
+        statement = f"copy {table} ({', '.join(columns)}) from stdin"
+        with conn.cursor() as cur, cur.copy(statement) as copy:
+            for row in spark.table(source).select(*columns).toLocalIterator():
+                copy.write_row(tuple(row))
+        counts[table] = lakebase.query(conn, f"select count(*) as n from {table}")[0]["n"]
+    lakebase.execute(
+        conn,
+        "create index if not exists gold_condition_scores_lookup_idx"
+        " on raincheck.gold_condition_scores (destination_slug, scheduled_date, day_part)",
+    )
+    return counts
 
 
 def seed_user(conn: psycopg.Connection) -> int:
