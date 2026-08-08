@@ -1,4 +1,7 @@
+from __future__ import annotations
+
 import time
+from typing import TYPE_CHECKING
 
 from databricks.sdk import WorkspaceClient
 from databricks.sdk.core import Config
@@ -9,17 +12,14 @@ from databricks.sdk.service.vectorsearch import (
     PipelineType,
     VectorIndexType,
 )
-from pyspark.sql import SparkSession
-from pyspark.sql.types import (
-    ArrayType,
-    FloatType,
-    IntegerType,
-    StringType,
-    StructField,
-    StructType,
-)
 
 from raincheck import chunking, config, wiki
+
+if TYPE_CHECKING:
+    from pyspark.sql import SparkSession
+
+# pyspark is imported inside the functions that need it. The Streamlit app pulls
+# this module in for search alone and its runtime has no Spark installed.
 
 # Free Edition rate limits this endpoint by input count, not request count.
 # Twenty-five inputs in one call is refused; ten goes through. Larger batches
@@ -27,19 +27,29 @@ from raincheck import chunking, config, wiki
 EMBED_BATCH = 10
 EMBED_PAUSE_SECONDS = 0.5
 
-TEXT_CHUNKS_SCHEMA = StructType(
-    [
-        StructField("chunk_id", StringType(), False),
-        StructField("destination_slug", StringType(), False),
-        StructField("source", StringType(), False),
-        StructField("page_title", StringType(), False),
-        StructField("section_path", StringType(), False),
-        StructField("chunk_index", IntegerType(), False),
-        StructField("body", StringType(), False),
-        StructField("char_count", IntegerType(), False),
-        StructField("embedding", ArrayType(FloatType()), False),
-    ]
-)
+def text_chunks_schema():
+    from pyspark.sql.types import (
+        ArrayType,
+        FloatType,
+        IntegerType,
+        StringType,
+        StructField,
+        StructType,
+    )
+
+    return StructType(
+        [
+            StructField("chunk_id", StringType(), False),
+            StructField("destination_slug", StringType(), False),
+            StructField("source", StringType(), False),
+            StructField("page_title", StringType(), False),
+            StructField("section_path", StringType(), False),
+            StructField("chunk_index", IntegerType(), False),
+            StructField("body", StringType(), False),
+            StructField("char_count", IntegerType(), False),
+            StructField("embedding", ArrayType(FloatType()), False),
+        ]
+    )
 
 
 def _embed_client() -> WorkspaceClient:
@@ -88,7 +98,7 @@ def build_text_chunks(spark: SparkSession, destinations: list[dict]) -> int:
     rows = collect_chunks(destinations)
     for row, vector in zip(rows, embed_texts([r["body"] for r in rows])):
         row["embedding"] = vector
-    spark.createDataFrame(rows, TEXT_CHUNKS_SCHEMA).write.mode("overwrite").option(
+    spark.createDataFrame(rows, text_chunks_schema()).write.mode("overwrite").option(
         "overwriteSchema", "true"
     ).saveAsTable(config.TEXT_CHUNKS)
     # A Delta Sync index reads its source through the change feed, and index
