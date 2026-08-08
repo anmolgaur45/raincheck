@@ -162,25 +162,38 @@ with conditions_tab:
 
 with activity_tab:
     st.subheader("Agent activity")
-    actions = lakebase.query(
+    st.caption(
+        "Built from the Lakebase change data feed: every insert and update on the "
+        "agent's tables is captured in Unity Catalog and rolled up in Delta."
+    )
+
+    churn = lakebase.query(
+        conn, "select * from gold_itinerary_churn where trip_id = %s", (trip_id,)
+    )
+    daily = lakebase.query(
         conn,
         """
-        select tool_name, trigger, is_write, outcome, latency_ms, reason, created_at
-        from agent_actions order by action_id desc limit 200
+        select activity_date, tool_name, trigger, calls, writes, errors, p50_latency_ms
+        from gold_agent_activity_daily order by activity_date desc, calls desc
         """,
     )
-    if not actions:
-        st.info("The agent has not run yet.")
+
+    if not daily:
+        st.info("No rollup yet. Run notebooks/05_cdf_analytics.py after using the agent.")
     else:
-        frame = pd.DataFrame(actions)
-        writes = frame[frame["is_write"]]
-        left, right = st.columns(2)
-        left.metric("Tool calls logged", len(frame))
-        if len(writes):
-            share = (writes["trigger"] == "conflict_scan").mean()
-            right.metric("Writes from a conflict scan", f"{share:.0%}")
-        st.caption(
-            "TODO phase 7 replaces this with gold_agent_activity_daily and "
-            "gold_itinerary_churn, built from the Lakebase change feed."
-        )
+        frame = pd.DataFrame(daily)
+        left, middle, right = st.columns(3)
+        left.metric("Tool calls", int(frame["calls"].sum()))
+        middle.metric("Writes", int(frame["writes"].sum()))
+        right.metric("Errors", int(frame["errors"].sum()))
+
+        if churn and churn[0]["moves"]:
+            row = churn[0]
+            st.markdown(
+                f"**{row['conflict_scan_share']:.0%} of itinerary moves on this trip came "
+                f"from the agent finding a problem**, not from being asked "
+                f"({row['moves_from_conflict_scan']} of {row['moves']})."
+            )
+
+        st.markdown("**By tool and trigger**")
         st.dataframe(frame, use_container_width=True, hide_index=True)
