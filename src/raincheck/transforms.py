@@ -1,6 +1,13 @@
 from pyspark.sql import Column, DataFrame, SparkSession
 from pyspark.sql import functions as F
-from pyspark.sql.types import ArrayType, DoubleType, StringType, StructField, StructType
+from pyspark.sql.types import (
+    ArrayType,
+    DoubleType,
+    StringType,
+    StructField,
+    StructType,
+    TimestampType,
+)
 from pyspark.sql.window import Window
 
 from raincheck import config
@@ -161,16 +168,74 @@ def day_part_conditions(spark: SparkSession) -> DataFrame:
     )
     joined = current.join(air, ["destination_slug", "valid_ts"], "left")
 
-    return joined.groupBy(
-        "destination_slug",
-        F.to_date("valid_ts").alias("scheduled_date"),
-        "day_part",
-    ).agg(
-        F.max("precipitation_probability").alias("max_precipitation_probability"),
-        F.sum("precipitation").alias("sum_precipitation"),
-        F.avg("apparent_temperature").alias("mean_apparent_temperature"),
-        F.max("us_aqi").alias("max_us_aqi"),
-        F.avg("uv_index").alias("mean_uv_index"),
-        F.max("wind_speed_10m").alias("max_wind_speed"),
-        F.max("forecast_run_ts").alias("forecast_run_ts"),
+    return (
+        joined.groupBy(
+            "destination_slug",
+            F.to_date("valid_ts").alias("scheduled_date"),
+            "day_part",
+        )
+        .agg(
+            F.max("precipitation_probability").alias("max_precipitation_probability"),
+            F.sum("precipitation").alias("sum_precipitation"),
+            F.avg("apparent_temperature").alias("mean_apparent_temperature"),
+            F.max("us_aqi").alias("max_us_aqi"),
+            F.avg("uv_index").alias("mean_uv_index"),
+            F.max("wind_speed_10m").alias("max_wind_speed"),
+            F.max("forecast_run_ts").alias("forecast_run_ts"),
+        )
+        .withColumn("source", F.lit("forecast"))
+        # Air quality runs 7 days against the forecast's 16. A null beyond that
+        # is missing data, not clean air, and the penalty coalesces it to zero.
+        # Carry the distinction so the agent cannot claim air it never saw.
+        .withColumn("aqi_known", F.col("max_us_aqi").isNotNull())
+    )
+
+
+def _day_part_hours() -> Column:
+    expr = F.lit(None).cast(DoubleType())
+    for name, start, end in config.DAY_PARTS:
+        expr = F.when(F.col("day_part") == name, F.lit(float(end - start))).otherwise(expr)
+    return expr
+
+
+def normals_conditions(spark: SparkSession, horizon_days: int = 365) -> DataFrame:
+    """Climate normals shaped like forecast conditions, for dates past the horizon.
+
+    The forecast reaches 16 days and trips get planned further out than that, so
+    beyond that point the same penalties are applied to five year monthly normals
+    instead. wet_hour_fraction stands in for precipitation probability: both
+    answer how likely rain is in this slot, one from a model and one from history.
+
+    Air quality and UV have no equivalent here because the archive API returns
+    weather only, so both stay null and their penalties fall to zero.
+    """
+    forecast_end = (
+        spark.table(config.SILVER_FORECAST_HOURLY)
+        .agg(F.max(F.to_date("valid_ts")).alias("d"))
+        .collect()[0]["d"]
+    )
+    dates = spark.sql(
+        "select explode(sequence("
+        f"date_add(to_date('{forecast_end}'), 1), "
+        f"date_add(current_date(), {horizon_days}), "
+        "interval 1 day)) as scheduled_date"
+    )
+    normals = spark.table(config.GOLD_CLIMATE_NORMALS)
+
+    return (
+        dates.join(normals, F.month(F.col("scheduled_date")) == F.col("month"))
+        .select(
+            "destination_slug",
+            "scheduled_date",
+            "day_part",
+            (F.col("wet_hour_fraction") * 100.0).alias("max_precipitation_probability"),
+            (F.col("mean_precipitation") * _day_part_hours()).alias("sum_precipitation"),
+            F.col("mean_apparent_temperature"),
+            F.lit(None).cast(DoubleType()).alias("max_us_aqi"),
+            F.lit(None).cast(DoubleType()).alias("mean_uv_index"),
+            F.col("mean_wind_speed").alias("max_wind_speed"),
+            F.lit(None).cast(TimestampType()).alias("forecast_run_ts"),
+            F.lit("normals").alias("source"),
+            F.lit(False).alias("aqi_known"),
+        )
     )

@@ -54,11 +54,11 @@ print(f"{scoring.build_condition_scores(spark)} rows in {config.GOLD_CONDITION_S
 
 display(
     spark.sql(f"""
-        select dominant_penalty, count(*) as rows,
+        select source, aqi_known, dominant_penalty, count(*) as rows,
                round(avg(score), 1) as mean_score,
                sum(case when score < {config.CONFLICT_THRESHOLD} then 1 else 0 end) as conflicts
         from {config.GOLD_CONDITION_SCORES}
-        group by dominant_penalty
+        group by source, aqi_known, dominant_penalty
         order by rows desc
     """)
 )

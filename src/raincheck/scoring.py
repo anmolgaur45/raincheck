@@ -3,13 +3,19 @@ from pyspark.sql import functions as F
 from pyspark.sql.types import DoubleType, StringType
 
 from raincheck import config
-from raincheck.transforms import day_part_conditions
+from raincheck.transforms import day_part_conditions, normals_conditions
 
 # Hand tuned rather than fitted. The target was that Delhi in January and Munnar
 # in July both produce conflicts while ordinary days do not, which is what makes
 # the agent's repairs look like judgement instead of noise.
 WEIGHTS = {
-    "rain_per_pct": 0.6,
+    # 0.6 was the first cut and it made 52% of all rows conflicts: an Indian
+    # monsoon sits at 100% probability for days, so every outdoor slot failed and
+    # no slot anywhere cleared the acceptable threshold. 0.35 keeps a wet
+    # afternoon below the conflict line while leaving a drier early morning
+    # reachable, which is the difference between the agent moving an item and
+    # giving up on it.
+    "rain_per_pct": 0.35,
     "rain_heavy_mm": 5.0,
     "rain_heavy_extra": 15.0,
     "heat_threshold_c": 32.0,
@@ -144,7 +150,7 @@ def add_dominant(df: DataFrame) -> DataFrame:
 
 
 def build_condition_scores(spark: SparkSession) -> int:
-    conditions = day_part_conditions(spark)
+    conditions = day_part_conditions(spark).unionByName(normals_conditions(spark))
     activities = spark.table(config.REF_ACTIVITIES).select(
         "destination_slug",
         F.col("name").alias("activity_name"),
