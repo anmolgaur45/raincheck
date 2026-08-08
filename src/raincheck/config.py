@@ -11,6 +11,8 @@ EMBED_ENDPOINT = "databricks-gte-large-en"
 VECTOR_SEARCH_ENDPOINT = "raincheck-vs"
 
 LAKEBASE_INSTANCE = "raincheck-lb"
+LAKEBASE_BRANCH = "production"
+LAKEBASE_ENDPOINT = "primary"
 LAKEBASE_DB = "databricks_postgres"
 LAKEBASE_SCHEMA = "raincheck"
 
