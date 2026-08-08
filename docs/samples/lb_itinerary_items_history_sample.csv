@@ -1,0 +1,36 @@
+_pg_change_type,_pg_lsn,_pg_xid,item_id,trip_id,scheduled_date,day_part,moved_from_date,moved_from_day_part,reason
+insert,35147320,5245,1,1,2027-07-14,afternoon,,,
+update_preimage,94212328,5632,1,1,2027-07-14,afternoon,,,
+update_postimage,94212328,5632,1,1,2027-07-14,early_morning,2027-07-14,afternoon,afternoon rainfall probability is 88%
+update_preimage,94280224,5686,1,1,2027-07-14,early_morning,2027-07-14,afternoon,afternoon rainfall probability is 88%
+update_postimage,94280224,5686,1,1,2027-07-14,afternoon,,,
+update_preimage,94287952,5704,1,1,2027-07-14,afternoon,,,
+update_postimage,94287952,5704,1,1,2027-07-14,early_morning,2027-07-14,afternoon,Afternoon rainfall probability is 88%
+update_preimage,94375480,5823,1,1,2027-07-14,early_morning,2027-07-14,afternoon,Afternoon rainfall probability is 88%
+update_postimage,94375480,5823,1,1,2027-07-14,afternoon,,,
+update_preimage,94383432,5842,1,1,2027-07-14,afternoon,,,
+update_postimage,94383432,5842,1,1,2027-07-14,early_morning,2027-07-14,afternoon,afternoon rainfall probability 88% (source: normals) caused low score 44.1
+insert,35148112,5245,2,1,2027-07-14,evening,,,
+insert,35148536,5245,3,1,2027-07-15,morning,,,
+insert,35148960,5245,4,1,2027-07-15,afternoon,,,
+insert,35149384,5245,5,1,2027-07-16,afternoon,,,
+update_preimage,94216288,5642,5,1,2027-07-16,afternoon,,,
+update_postimage,94216288,5642,5,1,2027-07-16,early_morning,2027-07-16,afternoon,afternoon rainfall probability is 88%
+update_preimage,94280488,5686,5,1,2027-07-16,early_morning,2027-07-16,afternoon,afternoon rainfall probability is 88%
+update_postimage,94280488,5686,5,1,2027-07-14,afternoon,,,
+update_preimage,94280752,5686,5,1,2027-07-14,afternoon,,,
+update_postimage,94280752,5686,5,1,2027-07-16,afternoon,,,
+update_preimage,94291072,5713,5,1,2027-07-16,afternoon,,,
+update_postimage,94291072,5713,5,1,2027-07-16,early_morning,2027-07-16,afternoon,Afternoon rainfall probability is 88%
+update_preimage,94375744,5823,5,1,2027-07-16,early_morning,2027-07-16,afternoon,Afternoon rainfall probability is 88%
+update_postimage,94375744,5823,5,1,2027-07-14,afternoon,,,
+update_preimage,94376008,5823,5,1,2027-07-14,afternoon,,,
+update_postimage,94376008,5823,5,1,2027-07-16,afternoon,,,
+update_preimage,94387256,5852,5,1,2027-07-16,afternoon,,,
+update_postimage,94387256,5852,5,1,2027-07-16,early_morning,2027-07-16,afternoon,afternoon rainfall probability 88% (source: normals) caused low score 44.1
+insert,35149808,5245,6,1,2027-07-17,morning,,,
+insert,35150464,5245,7,2,2026-08-05,morning,,,
+insert,35150952,5245,8,2,2026-08-05,evening,,,
+insert,35151376,5245,9,2,2026-08-06,morning,,,
+insert,35151800,5245,10,2,2026-08-06,evening,,,
+insert,35152248,5245,11,2,2026-08-07,early_morning,,,

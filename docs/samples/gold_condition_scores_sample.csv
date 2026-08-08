@@ -1,0 +1,181 @@
+destination_slug,activity_name,scheduled_date,day_part,source,aqi_known,max_precip_prob,mean_apparent_temp,max_us_aqi,penalty_rain,penalty_heat,penalty_cold,penalty_aqi,penalty_uv,penalty_wind,penalty_timing,score,dominant_penalty,dominant_metric,dominant_metric_label
+jaisalmer,Bada Bagh cenotaphs,2026-08-05,afternoon,forecast,True,0.0,38.4,1720.0,0.0,10.7,0.0,405.0,0.0,0.0,10.0,0.0,aqi,1720.0,afternoon air quality index
+jaisalmer,Gadisar Lake,2026-08-05,afternoon,forecast,True,0.0,38.4,1720.0,0.0,5.4,0.0,405.0,0.0,0.0,10.0,0.0,aqi,1720.0,afternoon air quality index
+jaisalmer,Patwon ki Haveli,2026-08-05,afternoon,forecast,True,0.0,38.4,1720.0,0.0,0.0,0.0,162.0,0.0,0.0,10.0,0.0,aqi,1720.0,afternoon air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-05,afternoon,forecast,True,0.0,38.4,1720.0,0.0,16.1,0.0,405.0,0.0,0.0,10.0,0.0,aqi,1720.0,afternoon air quality index
+jaisalmer,Jaisalmer Fort,2026-08-05,afternoon,forecast,True,0.0,38.4,1720.0,0.0,16.1,0.0,405.0,0.0,0.0,10.0,0.0,aqi,1720.0,afternoon air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-05,early_morning,forecast,True,0.0,29.8,1621.0,0.0,0.0,0.0,380.3,0.0,0.0,10.0,0.0,aqi,1621.0,early morning air quality index
+jaisalmer,Gadisar Lake,2026-08-05,early_morning,forecast,True,0.0,29.8,1621.0,0.0,0.0,0.0,380.3,0.0,0.0,0.0,0.0,aqi,1621.0,early morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-05,early_morning,forecast,True,0.0,29.8,1621.0,0.0,0.0,0.0,152.1,0.0,0.0,10.0,0.0,aqi,1621.0,early morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-05,early_morning,forecast,True,0.0,29.8,1621.0,0.0,0.0,0.0,380.3,0.0,0.0,10.0,0.0,aqi,1621.0,early morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-05,early_morning,forecast,True,0.0,29.8,1621.0,0.0,0.0,0.0,380.3,0.0,0.0,10.0,0.0,aqi,1621.0,early morning air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-05,evening,forecast,True,0.0,35.5,1839.0,0.0,5.8,0.0,434.8,0.0,0.0,0.0,0.0,aqi,1839.0,evening air quality index
+jaisalmer,Gadisar Lake,2026-08-05,evening,forecast,True,0.0,35.5,1839.0,0.0,2.9,0.0,434.8,0.0,0.0,10.0,0.0,aqi,1839.0,evening air quality index
+jaisalmer,Patwon ki Haveli,2026-08-05,evening,forecast,True,0.0,35.5,1839.0,0.0,0.0,0.0,173.9,0.0,0.0,10.0,0.0,aqi,1839.0,evening air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-05,evening,forecast,True,0.0,35.5,1839.0,0.0,8.8,0.0,434.8,0.0,0.0,0.0,0.0,aqi,1839.0,evening air quality index
+jaisalmer,Jaisalmer Fort,2026-08-05,evening,forecast,True,0.0,35.5,1839.0,0.0,8.8,0.0,434.8,0.0,0.0,10.0,0.0,aqi,1839.0,evening air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-05,morning,forecast,True,0.0,33.5,1647.0,0.0,2.5,0.0,386.8,0.0,0.0,10.0,0.0,aqi,1647.0,morning air quality index
+jaisalmer,Gadisar Lake,2026-08-05,morning,forecast,True,0.0,33.5,1647.0,0.0,1.3,0.0,386.8,0.0,0.0,10.0,0.0,aqi,1647.0,morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-05,morning,forecast,True,0.0,33.5,1647.0,0.0,0.0,0.0,154.7,0.0,0.0,0.0,0.0,aqi,1647.0,morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-05,morning,forecast,True,0.0,33.5,1647.0,0.0,3.8,0.0,386.8,0.0,0.0,10.0,0.0,aqi,1647.0,morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-05,morning,forecast,True,0.0,33.5,1647.0,0.0,3.8,0.0,386.8,0.0,0.0,0.0,0.0,aqi,1647.0,morning air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-06,afternoon,forecast,True,0.0,37.4,1737.0,0.0,8.9,0.0,409.3,0.0,0.0,10.0,0.0,aqi,1737.0,afternoon air quality index
+jaisalmer,Gadisar Lake,2026-08-06,afternoon,forecast,True,0.0,37.4,1737.0,0.0,4.5,0.0,409.3,0.0,0.0,10.0,0.0,aqi,1737.0,afternoon air quality index
+jaisalmer,Patwon ki Haveli,2026-08-06,afternoon,forecast,True,0.0,37.4,1737.0,0.0,0.0,0.0,163.7,0.0,0.0,10.0,0.0,aqi,1737.0,afternoon air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-06,afternoon,forecast,True,0.0,37.4,1737.0,0.0,13.4,0.0,409.3,0.0,0.0,10.0,0.0,aqi,1737.0,afternoon air quality index
+jaisalmer,Jaisalmer Fort,2026-08-06,afternoon,forecast,True,0.0,37.4,1737.0,0.0,13.4,0.0,409.3,0.0,0.0,10.0,0.0,aqi,1737.0,afternoon air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-06,early_morning,forecast,True,0.0,28.5,2083.0,0.0,0.0,0.0,495.8,0.0,0.0,10.0,0.0,aqi,2083.0,early morning air quality index
+jaisalmer,Gadisar Lake,2026-08-06,early_morning,forecast,True,0.0,28.5,2083.0,0.0,0.0,0.0,495.8,0.0,0.0,0.0,0.0,aqi,2083.0,early morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-06,early_morning,forecast,True,0.0,28.5,2083.0,0.0,0.0,0.0,198.3,0.0,0.0,10.0,0.0,aqi,2083.0,early morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-06,early_morning,forecast,True,0.0,28.5,2083.0,0.0,0.0,0.0,495.8,0.0,0.0,10.0,0.0,aqi,2083.0,early morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-06,early_morning,forecast,True,0.0,28.5,2083.0,0.0,0.0,0.0,495.8,0.0,0.0,10.0,0.0,aqi,2083.0,early morning air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-06,evening,forecast,True,0.0,35.4,1572.0,0.0,5.6,0.0,368.0,0.0,0.0,0.0,0.0,aqi,1572.0,evening air quality index
+jaisalmer,Gadisar Lake,2026-08-06,evening,forecast,True,0.0,35.4,1572.0,0.0,2.8,0.0,368.0,0.0,0.0,10.0,0.0,aqi,1572.0,evening air quality index
+jaisalmer,Patwon ki Haveli,2026-08-06,evening,forecast,True,0.0,35.4,1572.0,0.0,0.0,0.0,147.2,0.0,0.0,10.0,0.0,aqi,1572.0,evening air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-06,evening,forecast,True,0.0,35.4,1572.0,0.0,8.4,0.0,368.0,0.0,0.0,0.0,0.0,aqi,1572.0,evening air quality index
+jaisalmer,Jaisalmer Fort,2026-08-06,evening,forecast,True,0.0,35.4,1572.0,0.0,8.4,0.0,368.0,0.0,0.0,10.0,0.0,aqi,1572.0,evening air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-06,morning,forecast,True,0.0,31.6,1929.0,0.0,0.0,0.0,457.3,0.0,0.0,10.0,0.0,aqi,1929.0,morning air quality index
+jaisalmer,Gadisar Lake,2026-08-06,morning,forecast,True,0.0,31.6,1929.0,0.0,0.0,0.0,457.3,0.0,0.0,10.0,0.0,aqi,1929.0,morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-06,morning,forecast,True,0.0,31.6,1929.0,0.0,0.0,0.0,182.9,0.0,0.0,0.0,0.0,aqi,1929.0,morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-06,morning,forecast,True,0.0,31.6,1929.0,0.0,0.0,0.0,457.3,0.0,0.0,10.0,0.0,aqi,1929.0,morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-06,morning,forecast,True,0.0,31.6,1929.0,0.0,0.0,0.0,457.3,0.0,0.0,0.0,0.0,aqi,1929.0,morning air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-07,afternoon,forecast,True,1.0,39.2,1321.0,0.4,12.0,0.0,305.3,0.0,0.0,10.0,0.0,aqi,1321.0,afternoon air quality index
+jaisalmer,Gadisar Lake,2026-08-07,afternoon,forecast,True,1.0,39.2,1321.0,0.4,6.0,0.0,305.3,0.0,0.0,10.0,0.0,aqi,1321.0,afternoon air quality index
+jaisalmer,Patwon ki Haveli,2026-08-07,afternoon,forecast,True,1.0,39.2,1321.0,0.0,0.0,0.0,122.1,0.0,0.0,10.0,0.0,aqi,1321.0,afternoon air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-07,afternoon,forecast,True,1.0,39.2,1321.0,0.4,18.0,0.0,305.3,0.0,0.0,10.0,0.0,aqi,1321.0,afternoon air quality index
+jaisalmer,Jaisalmer Fort,2026-08-07,afternoon,forecast,True,1.0,39.2,1321.0,0.4,18.0,0.0,305.3,0.0,0.0,10.0,0.0,aqi,1321.0,afternoon air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-07,early_morning,forecast,True,0.0,28.8,1282.0,0.0,0.0,0.0,295.5,0.0,0.0,10.0,0.0,aqi,1282.0,early morning air quality index
+jaisalmer,Gadisar Lake,2026-08-07,early_morning,forecast,True,0.0,28.8,1282.0,0.0,0.0,0.0,295.5,0.0,0.0,0.0,0.0,aqi,1282.0,early morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-07,early_morning,forecast,True,0.0,28.8,1282.0,0.0,0.0,0.0,118.2,0.0,0.0,10.0,0.0,aqi,1282.0,early morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-07,early_morning,forecast,True,0.0,28.8,1282.0,0.0,0.0,0.0,295.5,0.0,0.0,10.0,0.0,aqi,1282.0,early morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-07,early_morning,forecast,True,0.0,28.8,1282.0,0.0,0.0,0.0,295.5,0.0,0.0,10.0,0.0,aqi,1282.0,early morning air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-07,evening,forecast,True,4.0,36.3,1171.0,1.4,7.2,0.0,267.8,0.0,0.0,0.0,0.0,aqi,1171.0,evening air quality index
+jaisalmer,Gadisar Lake,2026-08-07,evening,forecast,True,4.0,36.3,1171.0,1.4,3.6,0.0,267.8,0.0,0.0,10.0,0.0,aqi,1171.0,evening air quality index
+jaisalmer,Patwon ki Haveli,2026-08-07,evening,forecast,True,4.0,36.3,1171.0,0.0,0.0,0.0,107.1,0.0,0.0,10.0,0.0,aqi,1171.0,evening air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-07,evening,forecast,True,4.0,36.3,1171.0,1.4,10.7,0.0,267.8,0.0,0.0,0.0,0.0,aqi,1171.0,evening air quality index
+jaisalmer,Jaisalmer Fort,2026-08-07,evening,forecast,True,4.0,36.3,1171.0,1.4,10.7,0.0,267.8,0.0,0.0,10.0,0.0,aqi,1171.0,evening air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-07,morning,forecast,True,0.0,33.3,1333.0,0.0,2.2,0.0,308.3,0.0,0.0,10.0,0.0,aqi,1333.0,morning air quality index
+jaisalmer,Gadisar Lake,2026-08-07,morning,forecast,True,0.0,33.3,1333.0,0.0,1.1,0.0,308.3,0.0,0.0,10.0,0.0,aqi,1333.0,morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-07,morning,forecast,True,0.0,33.3,1333.0,0.0,0.0,0.0,123.3,0.0,0.0,0.0,0.0,aqi,1333.0,morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-07,morning,forecast,True,0.0,33.3,1333.0,0.0,3.3,0.0,308.3,0.0,0.0,10.0,0.0,aqi,1333.0,morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-07,morning,forecast,True,0.0,33.3,1333.0,0.0,3.3,0.0,308.3,0.0,0.0,0.0,0.0,aqi,1333.0,morning air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-08,afternoon,forecast,True,19.0,42.7,1278.0,6.6,17.8,0.0,294.5,0.0,0.0,10.0,0.0,aqi,1278.0,afternoon air quality index
+jaisalmer,Gadisar Lake,2026-08-08,afternoon,forecast,True,19.0,42.7,1278.0,6.6,8.9,0.0,294.5,0.0,0.0,10.0,0.0,aqi,1278.0,afternoon air quality index
+jaisalmer,Patwon ki Haveli,2026-08-08,afternoon,forecast,True,19.0,42.7,1278.0,0.0,0.0,0.0,117.8,0.0,0.0,10.0,0.0,aqi,1278.0,afternoon air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-08,afternoon,forecast,True,19.0,42.7,1278.0,6.6,26.7,0.0,294.5,0.0,0.0,10.0,0.0,aqi,1278.0,afternoon air quality index
+jaisalmer,Jaisalmer Fort,2026-08-08,afternoon,forecast,True,19.0,42.7,1278.0,6.6,26.7,0.0,294.5,0.0,0.0,10.0,0.0,aqi,1278.0,afternoon air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-08,early_morning,forecast,True,4.0,30.0,913.0,1.4,0.0,0.0,203.3,0.0,0.0,10.0,0.0,aqi,913.0,early morning air quality index
+jaisalmer,Gadisar Lake,2026-08-08,early_morning,forecast,True,4.0,30.0,913.0,1.4,0.0,0.0,203.3,0.0,0.0,0.0,0.0,aqi,913.0,early morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-08,early_morning,forecast,True,4.0,30.0,913.0,1.4,0.0,0.0,203.3,0.0,0.0,10.0,0.0,aqi,913.0,early morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-08,early_morning,forecast,True,4.0,30.0,913.0,1.4,0.0,0.0,203.3,0.0,0.0,10.0,0.0,aqi,913.0,early morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-08,early_morning,forecast,True,4.0,30.0,913.0,0.0,0.0,0.0,81.3,0.0,0.0,10.0,8.7,aqi,913.0,early morning air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-08,evening,forecast,True,22.0,39.6,1344.0,7.7,12.6,0.0,311.0,0.0,0.0,0.0,0.0,aqi,1344.0,evening air quality index
+jaisalmer,Gadisar Lake,2026-08-08,evening,forecast,True,22.0,39.6,1344.0,7.7,6.3,0.0,311.0,0.0,0.0,10.0,0.0,aqi,1344.0,evening air quality index
+jaisalmer,Patwon ki Haveli,2026-08-08,evening,forecast,True,22.0,39.6,1344.0,0.0,0.0,0.0,124.4,0.0,0.0,10.0,0.0,aqi,1344.0,evening air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-08,evening,forecast,True,22.0,39.6,1344.0,7.7,18.9,0.0,311.0,0.0,0.0,0.0,0.0,aqi,1344.0,evening air quality index
+jaisalmer,Jaisalmer Fort,2026-08-08,evening,forecast,True,22.0,39.6,1344.0,7.7,18.9,0.0,311.0,0.0,0.0,10.0,0.0,aqi,1344.0,evening air quality index
+jaisalmer,Bada Bagh cenotaphs,2026-08-08,morning,forecast,True,4.0,35.6,1134.0,1.4,6.0,0.0,258.5,0.0,0.0,10.0,0.0,aqi,1134.0,morning air quality index
+jaisalmer,Gadisar Lake,2026-08-08,morning,forecast,True,4.0,35.6,1134.0,1.4,3.0,0.0,258.5,0.0,0.0,10.0,0.0,aqi,1134.0,morning air quality index
+jaisalmer,Patwon ki Haveli,2026-08-08,morning,forecast,True,4.0,35.6,1134.0,0.0,0.0,0.0,103.4,0.0,0.0,0.0,0.0,aqi,1134.0,morning air quality index
+jaisalmer,Sam sand dunes camel safari,2026-08-08,morning,forecast,True,4.0,35.6,1134.0,1.4,9.1,0.0,258.5,0.0,0.0,10.0,0.0,aqi,1134.0,morning air quality index
+jaisalmer,Jaisalmer Fort,2026-08-08,morning,forecast,True,4.0,35.6,1134.0,1.4,9.1,0.0,258.5,0.0,0.0,0.0,0.0,aqi,1134.0,morning air quality index
+munnar,Kolukkumalai sunrise jeep,2027-07-14,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Eravikulam National Park,2027-07-14,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Meesapulimala trek,2027-07-14,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Mattupetty Dam boating,2027-07-14,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,0.0,54.1,rain,88.0,afternoon rainfall probability
+munnar,KDHP Tea Museum,2027-07-14,afternoon,normals,False,88.0,18.7,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-14,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Eravikulam National Park,2027-07-14,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-14,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,Meesapulimala trek,2027-07-14,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-14,early_morning,normals,False,48.0,16.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-14,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-14,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Eravikulam National Park,2027-07-14,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Meesapulimala trek,2027-07-14,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,KDHP Tea Museum,2027-07-14,evening,normals,False,54.0,17.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-14,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-14,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Meesapulimala trek,2027-07-14,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Eravikulam National Park,2027-07-14,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,0.0,77.1,rain,65.0,morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-14,morning,normals,False,65.0,18.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Kolukkumalai sunrise jeep,2027-07-15,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Eravikulam National Park,2027-07-15,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Meesapulimala trek,2027-07-15,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Mattupetty Dam boating,2027-07-15,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,0.0,54.1,rain,88.0,afternoon rainfall probability
+munnar,KDHP Tea Museum,2027-07-15,afternoon,normals,False,88.0,18.7,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-15,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Eravikulam National Park,2027-07-15,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-15,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,Meesapulimala trek,2027-07-15,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-15,early_morning,normals,False,48.0,16.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-15,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-15,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Eravikulam National Park,2027-07-15,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Meesapulimala trek,2027-07-15,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,KDHP Tea Museum,2027-07-15,evening,normals,False,54.0,17.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-15,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-15,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Meesapulimala trek,2027-07-15,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Eravikulam National Park,2027-07-15,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,0.0,77.1,rain,65.0,morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-15,morning,normals,False,65.0,18.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Kolukkumalai sunrise jeep,2027-07-16,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Eravikulam National Park,2027-07-16,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Meesapulimala trek,2027-07-16,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Mattupetty Dam boating,2027-07-16,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,0.0,54.1,rain,88.0,afternoon rainfall probability
+munnar,KDHP Tea Museum,2027-07-16,afternoon,normals,False,88.0,18.7,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-16,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Eravikulam National Park,2027-07-16,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-16,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,Meesapulimala trek,2027-07-16,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-16,early_morning,normals,False,48.0,16.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-16,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-16,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Eravikulam National Park,2027-07-16,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Meesapulimala trek,2027-07-16,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,KDHP Tea Museum,2027-07-16,evening,normals,False,54.0,17.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-16,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-16,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Meesapulimala trek,2027-07-16,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Eravikulam National Park,2027-07-16,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,0.0,77.1,rain,65.0,morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-16,morning,normals,False,65.0,18.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Kolukkumalai sunrise jeep,2027-07-17,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Eravikulam National Park,2027-07-17,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Meesapulimala trek,2027-07-17,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Mattupetty Dam boating,2027-07-17,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,0.0,54.1,rain,88.0,afternoon rainfall probability
+munnar,KDHP Tea Museum,2027-07-17,afternoon,normals,False,88.0,18.7,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-17,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Eravikulam National Park,2027-07-17,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-17,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,Meesapulimala trek,2027-07-17,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-17,early_morning,normals,False,48.0,16.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-17,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-17,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Eravikulam National Park,2027-07-17,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Meesapulimala trek,2027-07-17,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,KDHP Tea Museum,2027-07-17,evening,normals,False,54.0,17.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-17,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-17,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Meesapulimala trek,2027-07-17,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Eravikulam National Park,2027-07-17,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,0.0,77.1,rain,65.0,morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-17,morning,normals,False,65.0,18.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Kolukkumalai sunrise jeep,2027-07-18,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Eravikulam National Park,2027-07-18,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Meesapulimala trek,2027-07-18,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,10.0,44.1,rain,88.0,afternoon rainfall probability
+munnar,Mattupetty Dam boating,2027-07-18,afternoon,normals,False,88.0,18.7,,45.9,0.0,0.0,0.0,0.0,0.0,0.0,54.1,rain,88.0,afternoon rainfall probability
+munnar,KDHP Tea Museum,2027-07-18,afternoon,normals,False,88.0,18.7,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-18,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Eravikulam National Park,2027-07-18,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,10.0,73.1,rain,48.0,early morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-18,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,Meesapulimala trek,2027-07-18,early_morning,normals,False,48.0,16.4,,16.9,0.0,0.0,0.0,0.0,0.0,0.0,83.1,rain,48.0,early morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-18,early_morning,normals,False,48.0,16.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-18,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-18,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Eravikulam National Park,2027-07-18,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,Meesapulimala trek,2027-07-18,evening,normals,False,54.0,17.0,,19.0,0.0,0.0,0.0,0.0,0.0,10.0,71.0,rain,54.0,evening rainfall probability
+munnar,KDHP Tea Museum,2027-07-18,evening,normals,False,54.0,17.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,
+munnar,Mattupetty Dam boating,2027-07-18,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Kolukkumalai sunrise jeep,2027-07-18,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Meesapulimala trek,2027-07-18,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,10.0,67.1,rain,65.0,morning rainfall probability
+munnar,Eravikulam National Park,2027-07-18,morning,normals,False,65.0,18.4,,22.9,0.0,0.0,0.0,0.0,0.0,0.0,77.1,rain,65.0,morning rainfall probability
+munnar,KDHP Tea Museum,2027-07-18,morning,normals,False,65.0,18.4,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,100.0,none,,

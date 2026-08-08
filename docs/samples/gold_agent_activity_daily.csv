@@ -1,0 +1,8 @@
+activity_date,tool_name,trigger,calls,writes,errors,p50_latency_ms
+2026-08-08,check_conflicts,user,4,0,0,695
+2026-08-08,get_conditions,conflict_scan,3,0,0,736
+2026-08-08,get_conditions,user,1,0,0,36
+2026-08-08,get_itinerary,conflict_scan,2,0,0,694
+2026-08-08,get_itinerary,user,2,0,0,6
+2026-08-08,move_itinerary_item,conflict_scan,6,6,0,697
+2026-08-08,save_packing_item,user,4,4,0,7
